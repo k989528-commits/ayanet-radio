@@ -24,12 +24,17 @@ section h2{color:#e8bd62}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
 .card{background:#142541;padding:23px;border-radius:12px}
 .card h3{color:#e8bd62}
+.schedule{width:100%;border-collapse:collapse;background:#142541;border-radius:12px;overflow:hidden}
+.schedule th,.schedule td{padding:16px;text-align:left;border-bottom:1px solid #30415b}
+.schedule th{color:#e8bd62;background:#1b3152}
+.schedule tr:last-child td{border-bottom:0}
 footer{text-align:center;background:#101f38;padding:30px;color:#b9c4d4}
 @media(max-width:600px){
 header{display:block;text-align:center}
 nav{margin-top:18px}
 nav a{margin:8px;font-size:13px}
 .hero h1{font-size:34px}
+.schedule th,.schedule td{padding:11px;font-size:13px}
 }
 </style>
 </head>
@@ -40,6 +45,7 @@ nav a{margin:8px;font-size:13px}
 <nav>
 <a href="#home">Home</a>
 <a href="#shows">Programs</a>
+<a href="#schedule">Schedule</a>
 <a href="#music">Music</a>
 <a href="#about">About</a>
 </nav>
@@ -69,6 +75,24 @@ nav a{margin:8px;font-size:13px}
 <div class="card"><h3>Music Time</h3><p>Enjoy Gospel, Bongo, Afrobeat and more.</p></div>
 <div class="card"><h3>Talk & Connect</h3><p>Conversations, interviews and listener stories.</p></div>
 </div>
+</section>
+
+<section id="schedule">
+<h2>📻 PROGRAMME SCHEDULE</h2>
+<p>Our proposed daily radio timetable.</p>
+<table class="schedule">
+<thead>
+<tr><th>TIME</th><th>PROGRAMME</th></tr>
+</thead>
+<tbody>
+<tr><td>6:00 AM – 9:00 AM</td><td>Morning Vibes</td></tr>
+<tr><td>9:00 AM – 12:00 PM</td><td>Gospel & Inspiration</td></tr>
+<tr><td>12:00 PM – 3:00 PM</td><td>Music Time</td></tr>
+<tr><td>3:00 PM – 6:00 PM</td><td>Maasai, Samburu & Kikuyu Music</td></tr>
+<tr><td>6:00 PM – 9:00 PM</td><td>Evening Mix</td></tr>
+<tr><td>9:00 PM – 12:00 AM</td><td>Relaxing Music & Requests</td></tr>
+</tbody>
+</table>
 </section>
 
 <section id="music">
