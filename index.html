@@ -11,14 +11,14 @@
 body{margin:0;background:#081326;color:white;font-family:Arial,sans-serif}
 header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#101f38}
 .logo{font-size:25px;font-weight:bold;color:#e8bd62}
-nav a{color:white;text-decoration:none;margin-left:18px}
+nav a{color:white;text-decoration:none;margin-left:15px}
 .hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#173b62,#081326)}
 .hero h1{font-size:46px;color:#e8bd62;margin:15px}
 .hero p{color:#d4dbe7}
 .live{background:#c52b36;padding:9px 18px;border-radius:25px;font-size:13px}
 .player{max-width:550px;margin:30px auto;background:#172b49;padding:30px;border-radius:16px}
 .player h2{color:#e8bd62}
-button,.action{display:inline-block;background:#e8bd62;color:#081326;border:0;padding:16px 30px;border-radius:30px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none}
+button,.action{display:inline-block;background:#e8bd62;color:#081326;border:0;padding:14px 25px;border-radius:30px;font-weight:bold;font-size:15px;cursor:pointer;text-decoration:none}
 button:hover,.action:hover{background:#f5d48d}
 .whatsapp{background:#168b50;color:white}
 .whatsapp:hover{background:#20a45f}
@@ -27,6 +27,11 @@ section h2{color:#e8bd62}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
 .card{background:#142541;padding:23px;border-radius:12px}
 .card h3{color:#e8bd62}
+.now-playing{max-width:650px;margin:auto;background:linear-gradient(135deg,#1b3152,#142541);padding:30px;border-radius:16px;text-align:center;border:1px solid #425575}
+.now-playing h2{margin-top:0}
+.song-title{font-size:25px;color:#fff;font-weight:bold;margin:15px 0}
+.artist{color:#e8bd62;font-size:17px}
+.presenter{background:#142541;padding:25px;border-radius:14px;text-align:center}
 .schedule{width:100%;border-collapse:collapse;background:#142541;border-radius:12px;overflow:hidden}
 .schedule th,.schedule td{padding:16px;text-align:left;border-bottom:1px solid #30415b}
 .schedule th{color:#e8bd62;background:#1b3152}
@@ -35,8 +40,8 @@ section h2{color:#e8bd62}
 footer{text-align:center;background:#101f38;padding:30px;color:#b9c4d4}
 @media(max-width:600px){
 header{display:block;text-align:center}
-nav{margin-top:18px}
-nav a{margin:8px;font-size:13px}
+nav{margin-top:18px;line-height:2.5}
+nav a{margin:7px;font-size:13px}
 .hero h1{font-size:34px}
 .schedule th,.schedule td{padding:11px;font-size:13px}
 }
@@ -50,6 +55,7 @@ nav a{margin:8px;font-size:13px}
 <nav>
 <a href="#home">Home</a>
 <a href="#shows">Programs</a>
+<a href="#now">Now Playing</a>
 <a href="#schedule">Schedule</a>
 <a href="#music">Music</a>
 <a href="#requests">Requests</a>
@@ -73,6 +79,17 @@ nav a{margin:8px;font-size:13px}
 </div>
 </div>
 
+<section id="now">
+<h2>🎶 NOW PLAYING</h2>
+<div class="now-playing">
+<div style="font-size:45px">📻</div>
+<p>AYANET RADIO IS PLAYING</p>
+<div class="song-title" id="songTitle">Your favourite music</div>
+<div class="artist" id="songArtist">AYANET RADIO</div>
+<p>Stay tuned for more great music!</p>
+</div>
+</section>
+
 <section id="shows">
 <h2>OUR PROGRAMMES</h2>
 <div class="grid">
@@ -95,10 +112,18 @@ nav a{margin:8px;font-size:13px}
 </div>
 </section>
 
+<section id="presenter">
+<h2>🎙️ MEET OUR PRESENTERS</h2>
+<div class="presenter">
+<h3 style="color:#e8bd62">AYANET RADIO PRESENTERS</h3>
+<p>Bringing you music, entertainment, conversations and great company.</p>
+<p>Our presenters make every moment on AYANET RADIO special.</p>
+</div>
+</section>
+
 <section id="schedule">
 <h2>📻 PROGRAMME SCHEDULE</h2>
 <p>Our proposed daily radio timetable.</p>
-
 <table class="schedule">
 <thead>
 <tr><th>TIME</th><th>PROGRAMME</th></tr>
@@ -130,18 +155,14 @@ nav a{margin:8px;font-size:13px}
 
 <section id="requests">
 <h2>🎵 LISTENER SONG REQUESTS</h2>
-
 <div class="request-box">
 <h3>Have a song you would love to hear?</h3>
 <p>Send us your song request, dedication or greeting on WhatsApp.</p>
-
 <a class="action whatsapp"
 href="https://wa.me/254769701492?text=Hello%20AYANET%20RADIO!%20I%20would%20like%20to%20request%20a%20song.%20My%20name%20is%3A%20____.%20Song%3A%20____.%20Artist%3A%20____.%20My%20dedication%3A%20____."
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 💬 SEND SONG REQUEST
 </a>
-
 <p>We look forward to hearing from you!</p>
 </div>
 </section>
